@@ -1,0 +1,49 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background: black;
+}
+
+:root {
+   --orange: #E15307;
+   --white: #FFFFFF;
+   --green: #10AF2A;
+   --flag-height: 100px;
+}
+
+.flag-niger{
+    padding: 10em;
+    margin: 1em;
+    height: 100vh;
+    justify-items: center;
+    align-items: center;
+}
+
+.stripe{
+    height: var(--flag-height);
+    width: 400px;
+}
+
+.orange{
+    background-color: var(--orange);
+}
+
+.white{
+    background-color: var(--white);
+    position: relative;
+}
+
+.circle{
+    background-color: var(--orange);
+    height: 85px;
+    width: 85px;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.green{
+    background-color: var(--green);
+}
